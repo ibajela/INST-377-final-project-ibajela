@@ -1,0 +1,39 @@
+Hello Partner Installation Process  
+Project Overview
+  This project uses HTML, CSS and JavaScript for its frontend and makes uses of Node.js and Express for its backend, Supabase as it's chosen database and Js libraries. 
+Installation Process   
+  To install Hello Partner you would have to install Node.js,npm,Git and have access to an Integrated Development Environment such as Visual Studio. Ensure to clone the github repository and once that is done make sure to write in your terminal npm install. 
+  Technology used 
+  HTML 
+  JavaScript
+  Node.js
+  Express.js
+  Supabase 
+  Chart.js
+  Swiper.js
+  Rest Apis
+Running the application
+  To run the application please write npm start to your terminal.
+  Make use of insomia to also run it locally or you can use the vercel link provided to deploy it.
+Testing Instructions 
+    It is advisable to test all features in different browsers including for future testing purposes:
+    -The Home Page(Index.html)
+    -The About Page (about.html)
+    -The Student Profile Page (student-profile-html)
+    -The Personaility Page (personality.html)
+    -Chart vizualization of MBTI results
+    -Fetch requests
+    - Supabase 
+    -Swiper
+API endpoints 
+    HTTP methods      endpoint                                What it does 
+    GET               /api/profiles                           Gets student profiles.
+    POST              /api/profiles                           Creates a students profile and can submit it also.
+    GET               /api/personaility/questions             Gets questions from API.
+    POST              /api/personaility/score                 Processes and calculate answers from API.
+    GET               /api/personaility/types                 Gets personaility type information.
+
+
+Known Bugs and RoadMap expectations 
+Future developers can expect to experience some issue with APIS. This can also show up with SUPABASaE use and browser compatability testing. It may require additional testing in the future to ensure that it is working as accurately as possible.
+For future improvements better visualizations and accessibility could be a roapmap for the future to better improve Hello Partner.
