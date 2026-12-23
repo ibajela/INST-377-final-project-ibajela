@@ -12,4 +12,4 @@ Target Browsers include-
 The web application uses contemporary CSS which means it is able to accommodate all screen sizes. To check compatibility testing would need to be done to verify how it is displayed on 
 target browsers. Nevertheless, it was made to accommodate these browsers. 
 
-Development Manual Link-
+Development Manual Link -https://github.com/ibajela/INST-377-final-project-ibajela/blob/main/docs
