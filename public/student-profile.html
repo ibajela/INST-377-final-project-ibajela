@@ -1,0 +1,89 @@
+<html>
+        <head>
+        <title>Final Project</title>
+        <link rel="stylesheet" href="INST-377-final-project-ibajela.css">  
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <script src="INST-377-final-project-ibajela.js" defer></script> 
+
+
+         </head>
+    <body> 
+         <nav id="main-nav">
+                 <ul>
+                     <li><a href="index.html" >Home Page</a></li> 
+                     <li><a href="about.html">About Page</a></li> 
+                     <li><a href="student-profile.html">Student Profiles</a></li>
+                     <li><a href="personality.html">Personality</a></li> 
+                     
+                </ul>
+        </nav>
+
+        <main class="profile-main"> 
+            <div class="profile-heading">
+                <h1>Student Profiles</h1>
+                <h2>Build your profile, share your academic goals and connect with 
+                other students </h2> 
+
+            </div> 
+
+            <div class="create-profile" >
+                <h2>Create Your Profile</h2>  
+
+                <form id="student-profile-form">
+
+                    <label for="student_display_name">Display Name:</label>
+                    <input type="text" id="student_display_name" name="student_display_name" required>
+                    <br>
+
+                    <label for="major">Major:</label>
+                    <input type="text" id="major" name="major" required>
+                    <br>
+
+
+                    <label for="personality_type">Personality Type:</label>
+                    <input type="text" id="personaility_type" name="personaility_type">
+                    <br>
+
+                    <label for="academic_goal">Academic Goal:</label>
+                    <textarea id="academic_goal" name="academic_goal"></textarea>
+                    <br>
+
+                    <label for="interests">Interests:</label>
+                    <textarea id="interests" name="interests"></textarea>
+                    <br>
+
+                    <button type="submit" class="button-36">Create Profile</button>
+
+                </form>
+
+            </div>
+
+            <div class="swipe-profiles">
+
+                <h2>Explore Other Students</h2>
+
+                <p>Discover students with similar interests and academic goals.</p>
+
+                <div class="swiper">
+
+                    <div class="swiper-wrapper" id="student-profile-list">
+
+                    </div>
+
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+
+                </div>
+            </div>
+                
+           
+        </main> 
+
+        <footer>
+            <h2>Discover What Makes You, You.</h2>
+        </footer>
+        
+
+    </body>
+</html>

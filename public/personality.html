@@ -1,0 +1,69 @@
+<html>
+        <head>
+        <title>Final Project</title>
+        <link rel="stylesheet" href="INST-377-final-project-ibajela.css">
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="INST-377-final-project-ibajela.js" defer></script> 
+
+
+         </head>
+    <body> 
+         <nav id="main-nav">
+                 <ul>
+                     <li><a href="index.html" >Home Page</a></li> 
+                     <li><a href="about.html">About Page</a></li> 
+                     <li><a href="student-profile.html">Student Profiles</a></li>
+                     <li><a href="personality.html">Personality</a></li> 
+                     
+                </ul>
+        </nav>
+
+        <main class = "personality-main"> 
+            <div class="personality-heading">
+                <h1> Discover Your Personality</h1> 
+                <p>Understand yourself, explore your strengths, and discover how 
+                    you connect with other people.
+                </p>
+            </div>
+           
+            <div class="personality-quiz">
+                <h2>Personality Assessment</h2>
+                <p>Answer the following questions to the best of your ability. There are no wrong or 
+                    right answers.
+                </p> 
+                <div id="personality-questions">
+                    <p>Loading personality questiins</p>
+                </div>
+
+                <div class="quiz-buttons">
+                    <button class="button-36" id="previous-question" type="button">Previous question</button> 
+                    <button class="button-36" id="next-question" type="button">Next question</button>
+                    <button class="button-36" id="submit" type="button">Submit</button>
+                </div>
+            </div>
+
+            <div class="personality-results" id="personality-results">
+                <h2> Your personaility Results</h2>
+
+                 <div id="personality-type"></div>
+
+                 <div id="personality-description"></div>
+
+                <div class="personality-chart">
+                
+                    <h3>Your Personality Breakdown</h3>
+                
+                <canvas id="personalityChart"></canvas>
+            </div>
+        </div>
+
+            
+        </main> 
+
+        <footer>
+            <h2>Discover What Makes You, You.</h2>
+        </footer>
+        
+
+    </body>
+</html>
